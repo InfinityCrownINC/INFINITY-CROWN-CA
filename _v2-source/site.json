@@ -1,0 +1,31 @@
+{
+  "company": "INFINITY CROWN INC",
+  "consultation": "Consultation page",
+  "consultationUrl": "https://web.infinitycrown.ca/",
+  "contact": "Contact",
+  "copyright": "infinitycrown.ca, since 2019",
+  "country": "Canada",
+  "domain": "https://infinitycrown.ca",
+  "flag": "canada.png",
+  "footerNav": "Footer navigation",
+  "lang": "en-CA",
+  "locale": "en_CA",
+  "mainNav": "Main navigation",
+  "market": "Norge",
+  "marketLang": "nb",
+  "marketUrl": "https://infinitycrown.no/",
+  "menu": "Menu",
+  "privacy": "Privacy policy",
+  "registration": "Business number 707595963",
+  "services": "Services",
+  "skip": "Skip to content",
+  "work": "Selected work",
+  "home": {
+    "title": "INFINITY CROWN INC | Web Development &amp; IT Consulting",
+    "description": "Infinity Crown Inc. provides web development, website support and IT consulting for businesses in Canada."
+  },
+  "policy": {
+    "title": "Privacy notice | INFINITY CROWN INC",
+    "description": "Privacy policy for infinitycrown.ca"
+  }
+}
